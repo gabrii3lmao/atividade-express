@@ -6,6 +6,7 @@ import routes from "../routes/index.js";
 import produtosRoutes from "../routes/produtos.js"
 import voosRoutes from "../routes/voos.js";
 import pingRoutes from "../routes/ping.js";
+import alunoRoutes from "../routes/alunos.js";
 
 const __filename = fileURLToPath(import.meta.url);
 const __dirname = path.dirname(__filename);
@@ -21,7 +22,7 @@ app.use("/", routes);
 app.use("/produtos", produtosRoutes);
 app.use("/ping", pingRoutes);
 app.use("/voos", voosRoutes);
-
+app.use("/alunos", alunoRoutes);
 
 app.listen(3000, () => {
     console.log("Server is running on port 3000");
